@@ -1,0 +1,23 @@
+
+/* Aquí van tus estilos CSS */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #aaaaaa;
+}
+
+h1 {
+    color: #f60000;
+}
+p {
+    color: #2d9500;
+}
+
+section {
+    margin: 20px;
+    padding: 20px;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
